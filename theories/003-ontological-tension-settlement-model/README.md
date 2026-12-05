@@ -6,12 +6,13 @@ Matter is a "bound state" of energy. The universe exists in a state of constant 
 ## Claims
 | # | Claim | Status | Source |
 |---|---|---|---|
-| 1 | [Mass is a phase transition of energy (Shedding Principle)](https://) | `open` | |
+| 1 | [Mass as a Phase Transition: Binding Density increases as energy "sheds" during clumping](https://) | `standing` | |
 | 2 | [Gravity is a recursive feedback loop of clumping](https://) | `open` | |
-| 3 | [Expansion is the "Settlement" of the past into non-interaction](https://) | `open` | |
+| 3 | [Expansion is the "Settlement" of the past into non-interaction](https://) | `standing` | |
 | 4 | [The Observable Universe is a "Pocket" of competing tensions](https://) | `open` | |
 | 5 | [Dark Energy is the observed result of accelerating Universal Settlement](https://) | `open` | |
-| 6 | [Dark Matter is a detection of High-Complexity Clumping](https://) | `open` | |
+| 6 | [Dark Matter is a detection of High-Complexity Binding Density](https://) | `open` | |
+| 7 | [The "Energy Harvest": The past's "shed" energy fuels local pocket growth](https://) | `guess` | |
 
 ## Current Status
 The theory is in the "breaking down into claims" stage. We are currently exploring the link between chemical complexity and the "Mass State" to see if we can derive a "Complexity Coefficient" for gravity.
