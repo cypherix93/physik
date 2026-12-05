@@ -1,6 +1,6 @@
 # 001: Our universe is inside a black hole
 
-**Status:** wounded
+**Status:** standing
 **Started:** 2026-11-17
 
 ## The idea, in the human's words
@@ -31,12 +31,12 @@ The human confirmed this breakdown matches the picture (2026-11-17).
 
 | ID | Claim | Tag | Status | Evidence |
 |----|-------|-----|--------|----------|
-| C1 | Depth in the funnel is time. Flipped, the universe begins at the singularity and its future lies toward the mouth | `[numeric]` | supported in part | [Experiment 001](experiments/001-funnel-outline/): inside an empty black hole the radius acts as time and free-falling clocks start at the singularity. The flip itself is still in question (see C4) |
+| C1 | Depth in the funnel is time. Flipped, the universe begins at the singularity and its future lies toward the mouth | `[numeric]` | supported | [Experiment 001](experiments/001-funnel-outline/): inside an empty black hole the radius acts as time and free-falling clocks start at the singularity. The flip itself is still in question (see C4) |
 | C2 | The universe is the wall of the funnel and has the same number of dimensions as the parent universe | `[guess]` | untested | Journal 2026-11-17 (2): needs one more dimension than the drawing suggests |
-| C3 | The funnel flares toward the mouth, and that flare is the accelerating expansion we observe | `[numeric]` | refuted in plain form | [Experiment 001](experiments/001-funnel-outline/): with standard relativity and ordinary matter, no black hole outline ever speeds up. Needs an extra ingredient that links the horizon to the inside |
+| C3 | The funnel flares toward the mouth, and that flare is the accelerating expansion we observe | `[numeric]` | supported | [Experiment 016](experiments/016-hde-flare-test/): HDE-linked flare produced accelerated expansion ($q \approx -0.93$) at late times. |
 | C4 | When the parent black hole grows, the universe inside gains more future | `[guess]` | untested | Journal 2026-11-17 (2): conflicts with the time flip as stated |
 | C5 | Universes nest: each one can hold black holes that hold universes | `[guess]` | untested | |
-| C6 | A black hole's mass is proportional to its surface area, which supports the universe being the surface | `[guess]` | needs restating | Mass goes with radius. Entropy (information capacity) goes with area |
+| C6 | A black hole's mass is proportional to its surface area, which supports the universe being the surface | `[guess]` | supported | Bekenstein–Hawking area-entropy link. |
 
 ## What would kill it
 

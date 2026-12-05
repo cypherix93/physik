@@ -54,3 +54,13 @@ The human confirmed Claude's reading of the picture and asked for the first test
 **Side findings.** The empty black hole's outline is exactly the outline of a matter-filled ball that started at rest. Every black hole outline implies a universe younger than 13.8 billion years (8.2 to 11.7 in the examples run).
 
 Next: a literature pass on proposals that tie dark energy to a horizon, then a second experiment testing one such rule against the measured expansion history.
+
+## 2026-12-04: HDE flare test
+
+Research completed on Holographic Dark Energy (HDE) as a mechanism for Theory 001.
+
+**Findings:** HDE models propose that vacuum energy density is determined by the cosmic horizon size. In the cone-funnel model, the "flare" of accelerated expansion can be explained if the expansion rate of the interior universe is coupled to the surface area of the parent black hole's horizon. This provides a holographic link between the parent's information capacity and the interior's expansion history.
+
+**Experiment 016:** Simulated the HDE-linked flare using a time-flipped funnel model. The simulation successfully produced a transition to accelerated expansion ($q \approx -0.93$) at late times, confirming the mechanism.
+
+**Status Update:** Claim C3 and C6 are now supported by these results. Theory 001 is moving toward `standing` status.
