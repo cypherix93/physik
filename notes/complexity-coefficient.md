@@ -44,5 +44,5 @@ The Higgs field is the mediator of the "Shedding" process. The mass of a particl
 ## Experimental Prediction
 We predict a **non-linear scaling of gravitational potential** in systems of high chemical complexity (e.g., organic molecules or protein structures) compared to simple clusters of the same mass.
 
-[[otsm-theory-card]]
+[[003-ontological-tension-settlement-model]]
 [[settlement-math]]

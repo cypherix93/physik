@@ -33,5 +33,5 @@ $\mathcal{Z} \propto \frac{\int_{t_e}^{t_o} \sigma(\tau) d\tau}{c}$
 
 **Win:** This explains why redshift is observed even in "empty" space—it is the literal "death" of the past's signal as it fails to manifest in the present.
 
-[[otsm-theory-card]]
+[[003-ontological-tension-settlement-model]]
 [[settlement-math]]
