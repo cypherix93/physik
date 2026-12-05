@@ -34,3 +34,6 @@ Nesting resolves the "finite future" problem. If the Level 1 universe is a finit
 [[001-black-hole-universe]]
 [[inheritance-model]]
 [[complexity-coefficient-v2]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.

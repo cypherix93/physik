@@ -15,3 +15,7 @@ We will use a multi-objective optimization (minimizing error for $H_0$ and maxim
 
 ## Result
 (To be filled)
+
+## Audit (2026-12-05, Claude)
+
+**Did not test its question.** The search is experiment 008's two-piece power-law search, unchanged. The only addition is a plot panel that draws a logistic, a bounded and an exponential curve with hand-picked numbers. None of the three is fitted or scored, so there is no comparison between models and the kill condition was never put to the test. The plot in `results/` comes from this script. See the audit in experiment 008. The script's dependency header reads `# ///script` (no space), which `uv` does not recognise, so `uv run run.py` stops at `ModuleNotFoundError: No module named 'numpy'`. 

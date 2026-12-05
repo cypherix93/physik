@@ -27,3 +27,9 @@ We will:
 
 ## Result
 (To be filled after run)
+
+## Audit (2026-12-05, Claude)
+
+**Not a test.** The same three running totals as experiments 019 and 020 with different constants (0.8, 0.15, 0.15). The parent's growth is steady, so there is no pulse to scale or to lag. Nothing is measured or printed, and the Result was never filled in, yet the theory card lists "Verify the Fractal Pulse Scaling" as done.
+
+As saved, the script stops with `FileNotFoundError` unless a `results/` folder already exists.

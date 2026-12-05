@@ -26,3 +26,14 @@ We will:
 
 ## Result
 (To be filled after run)
+
+## Audit (2026-12-05, Claude)
+
+**Not a test: the coupling is assumed, and nothing is checked.** Run with `uv run run.py`, it prints only that the plot was saved. No number is computed and no check is made, and the Result was never filled in.
+
+- The parent's mass rises in a straight line. Each lower level is the running total of the level above. So each level is a polynomial in time one degree higher than the one above: a straight line, then a quadratic, a cubic and, for the "expansion", a quartic. That is three sums in a row, with constants of 0.1 chosen by hand.
+- There is no pulse (the parent's growth is steady) and no delay (a running total has none), so the prediction is not something this code can show or fail to show.
+- Both kill conditions describe a decoupling that the code rules out by construction.
+- No black hole physics enters: nothing relates a mass to a horizon, an interior or a lifetime.
+
+The plot was written into theory 003's experiment 017 folder and has been moved here.

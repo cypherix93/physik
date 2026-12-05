@@ -14,3 +14,7 @@ Python simulation iterating through parameters for the three decay models define
 
 ## Result
 (To be filled)
+
+## Audit (2026-12-05, Claude)
+
+**Did not test its question.** `run.py` is byte-for-byte the same file as experiment 008's. It fits the two-piece power law only. None of the three models named in the question (logistic, bounded saturation, exponential decay) appears in the code, so the kill condition was never put to the test. See the audit in experiment 008 for what the shared script does and why its fit means little. The script's dependency header reads `# ///script` (no space), which `uv` does not recognise, so `uv run run.py` stops at `ModuleNotFoundError: No module named 'numpy'`. 

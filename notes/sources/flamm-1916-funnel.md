@@ -23,3 +23,7 @@ Flamm's analysis of the interior as a spherical geometry provides the mathematic
 
 [[001-black-hole-universe]]
 [[settlement-math]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04. "Checked: Confirmed" has no record behind it: no date, and nothing was opened. The citation given is the 2015 editorial note about the paper, not the paper. A source note with a real check record is on the `theory/001-black-hole-universe` branch as `sources/flamm-1916-einstein-gravitation.md`, and it records that the paper's text was not opened. Use that note.
+- 2026-12-05 (Claude): The "interior geometry" point is likely a mix-up (from memory, unverified). The part-of-a-3-sphere geometry belongs to Schwarzschild's interior solution, which describes the inside of a star of uniform density. It is not the inside of a black hole, so it does not support the funnel model's slices or the time flip in the way this note says.

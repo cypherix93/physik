@@ -32,3 +32,7 @@ $$\Delta S_{total} = \Delta S \cdot (1 + \chi \cdot C)$$
 
 [[003-ontological-tension-settlement-model]]
 [[settlement-math]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.
+- 2026-12-05 (Claude): The entropic-force formulas follow a published proposal (Verlinde's entropic gravity; from memory, unverified). The complexity factor is added here with no derivation, and the paragraph on the equivalence principle asserts a fix without showing one.

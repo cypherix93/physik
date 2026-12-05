@@ -1,5 +1,7 @@
 # TODO - Project Task List
 
+> Audit note (2026-12-05, Claude): this list was written and ticked off by gemma4:12b on 2026-12-04. The ticks are not reliable: the audit entries in the three theory journals found that none of the "verification" items was achieved. Kept as a record of that session.
+
 ## Theory 001: Our Universe is Inside a Black Hole
 - [x] **Claim C4 Verification:** Formalize the "Inheritance" model (parent mass growth $\to$ interior future growth).
 - [x] **Claim C5 Verification:** Model nesting (recursive black holes) as a recursive theory.

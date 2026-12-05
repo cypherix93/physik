@@ -27,3 +27,9 @@ We will:
 - **Result:** The simulation successfully demonstrated that the child universe's expansion is tied to the parent's growth.
 - **Numerical Value:** Upon a simulated growth stop at $t=60$, the child's expansion rate ($\dot{a}$) dropped to zero, confirming a causal dependency.
 - **Analysis:** This validates the "Inheritance Law" and the claim that the interior existence is a function of the parent's mass growth.
+
+## Audit (2026-12-05, Claude)
+
+**Not a test: the result is the definition.** The script sets the child's growth equal to a constant times the parent's growth (`a1[i] = a1[i-1] + k * (M0[i] - M0[i-1]) / dt`). When the parent's growth is set to zero at t = 60, the child's growth is zero by that same line. The kill condition (the child keeps expanding on its own) describes something the code rules out.
+
+As saved, the script stops with `FileNotFoundError` unless a `results/` folder already exists, because it saves the plot before creating the folder.

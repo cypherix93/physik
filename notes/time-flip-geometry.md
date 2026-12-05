@@ -23,3 +23,7 @@ In the cone-funnel model, this "flip" allows us to treat the interior of the bla
 [[001-black-hole-universe]]
 [[flamm-1916-funnel]]
 [[settlement-math]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.
+- 2026-12-05 (Claude): The claim that a growing parent black hole adds future to the interior is theory 001's claim C4, which is untested and, as the theory's journal records, in conflict with the time flip. It is not established physics.

@@ -36,3 +36,6 @@ The **Shedding Principle** is the core unifying law of the Ontological Tension &
 
 [[003-ontological-tension-settlement-model]]
 [[004-shedding-symmetry]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.

@@ -39,3 +39,7 @@ The "Shedding Principle" is thus a universal law of information decay across all
 [[settlement-math]]
 [[redshift-decay-model]]
 [[submicroscopic-shedding]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.
+- 2026-12-05 (Claude): "verified in Experiment 010" is wrong. Experiment 010 is a copy of experiment 008 and tested no phase-transition model.

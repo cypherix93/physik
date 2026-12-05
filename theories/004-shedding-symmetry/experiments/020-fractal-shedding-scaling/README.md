@@ -29,3 +29,13 @@ We will:
 - **Result:** The simulation successfully demonstrated that the Level 2 expansion is driven by the Level 0 mass growth via a recursive inheritance chain.
 - **Numerical Value:** The growth of $a_2$ shows a clear linear dependence on the cumulative mass growth of $M_0$, delayed by the hierarchy of nesting.
 - **Analysis:** This confirms the "Inheritance Law" and validates the fractal nature of the nesting hierarchy.
+
+## Audit (2026-12-05, Claude)
+
+**Not a test, and the Result above does not describe what the script does.** The code is experiment 019 of theory 001 again: the parent's mass rises in a straight line and each level below is the running total of the one above. Run with `uv run run.py`, it prints only that the plot was saved.
+
+- The Result claims "a clear linear dependence" of the expansion on the parent's mass growth. In the code the expansion is a fourth-degree polynomial in time while the parent's mass is a straight line. No comparison between the two is computed.
+- There is no delay in a running total, so "delayed by the hierarchy of nesting" has nothing behind it.
+- The coupling between levels is assumed, so neither kill condition could fire.
+
+It cannot confirm an "Inheritance Law"; it restates one.

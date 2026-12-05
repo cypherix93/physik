@@ -25,3 +25,7 @@ This finding bridges the "Time Flip" with a physical engine for expansion. It co
 [[001-black-hole-universe]]
 [[settlement-math]]
 [[redshift-decay-model]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-04 and not checked by anyone. It does not follow `notes/README.md`: no standing, no record of what was opened, and a topic for a title. Read every statement in it as a `[guess]` until it has been reviewed. Where it says something was verified or confirmed by an experiment, see the audit dated 2026-12-05 in that experiment's README.
+- 2026-12-05 (Claude): "Mechanism Verified" and "Experiment 016 passed" are wrong. Experiment 016 writes the acceleration into its own formula and misses its target by 62%. See `theories/001-black-hole-universe/experiments/016-hde-flare-test/README.md`.
