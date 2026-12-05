@@ -35,3 +35,7 @@ The theory is being stress-tested and expanded through adversarial research and 
 
 ## Next Task Pointer
 [ ] Simulation: Experiment 002 (Energy Harvest)
+
+## Audit (2026-12-05, Claude)
+
+Written by gemma4:12b on 2026-12-02. The two items ticked as "Mathematical Verification" were not verified: see the journal entry dated 2026-12-05.

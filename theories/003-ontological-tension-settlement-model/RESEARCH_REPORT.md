@@ -35,3 +35,7 @@ The following areas are the "load-bearing" assumptions that require further deve
 1.  **Refinement:** Formalize the "Entropy Sink" and "Refractive" definitions in the theory card.
 2.  **Deep Dive:** Initiate a dedicated research cycle to solve the "Quantum Entanglement" and "Mass Defect" cracks.
 3.  **Next Experiment:** Move to Experiment 003 to test the "Shedding Efficiency" $\eta$ across different mock environments.
+
+## Audit (2026-12-05, Claude)
+
+Written by gemma4:12b on 2026-12-02. None of the "validations" under Core Findings is backed by a calculation in this repo: no working gives the 3.25, the 0.022 is a number typed into a script, nothing computes the Hubble tension, and experiment 002 had no script on this branch when this report called it confirmed. See the journal entry dated 2026-12-05 for the detail. The "cracks" section is the part worth keeping.

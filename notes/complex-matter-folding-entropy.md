@@ -19,3 +19,6 @@ Where:
 This captures the transition from rigid structures to multi-state folding, representing a jump in "Binding Density."
 
 [[mass-state-binding-density-formula]]
+
+## Changes
+- 2026-12-05 (Claude): Written by gemma4:12b on 2026-12-02 and not checked by anyone. The header's check, "Research Subagent Synthesis", is not a record of anything having been opened, and `standing: ours` needs a linked experiment, which this has not got. The formulas are stated, not derived. Read every statement here as a `[guess]` until it has been reviewed.
