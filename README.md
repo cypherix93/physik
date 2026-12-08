@@ -25,8 +25,8 @@ Experiments are self-contained. One might be forty lines of Python, another a sy
 | # | Theory | Status |
 |---|--------|--------|
 | 001 | [Our universe is inside a black hole](theories/001-black-hole-universe/) | wounded |
-| 003 | [Ontological tension settlement model](theories/003-ontological-tension-settlement-model/) | open |
-| 004 | [Shedding-Symmetry Model](theories/004-shedding-symmetry/) | open |
+| 002 | [Existence evolves: light becomes matter becomes life](theories/002-evolution-from-light/) | open |
+| 003 | [Matter settles into mass, and a deepening pocket makes expansion look accelerated](theories/003-ontological-tension-settlement-model/) | open |
 
 Statuses: **open** (still being broken into claims) · **standing** (has survived the tests so far) · **wounded** (a claim failed; the theory needs changing to survive) · **dead** (a core claim failed and no honest repair exists) · **parked** (not testable with what we have).
 
