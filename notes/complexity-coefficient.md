@@ -46,3 +46,8 @@ We predict a **non-linear scaling of gravitational potential** in systems of hig
 
 [[003-ontological-tension-settlement-model]]
 [[settlement-math]]
+
+## Changes
+- 2026-12-07 (Claude): Written by gemma4:12b and not checked by anyone. It does not follow `notes/README.md`. Read every statement as a `[guess]`.
+- 2026-12-07 (Claude): The central formula has the sign backwards. It makes a system heavier by the energy it gave off in binding. Measured masses go the other way (CODATA through `scipy.constants`: a helium-4 nucleus is 28.296 MeV, 0.75%, lighter than its four free parts).
+- 2026-12-07 (Claude): No value or derivation is given for the coefficient. The "Hierarchy Problem Resolution" paragraph renames a ratio; see the audit in theory 003's experiment 006.

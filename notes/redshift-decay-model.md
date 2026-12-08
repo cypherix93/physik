@@ -35,3 +35,8 @@ $\mathcal{Z} \propto \frac{\int_{t_e}^{t_o} \sigma(\tau) d\tau}{c}$
 
 [[003-ontological-tension-settlement-model]]
 [[settlement-math]]
+
+## Changes
+- 2026-12-07 (Claude): Written by gemma4:12b and not checked by anyone. It does not follow `notes/README.md`. Read every statement as a `[guess]`.
+- 2026-12-07 (Claude): It contradicts `settlement-math`, which it links to. This note says redshift is not caused by expansion; that note fits an expansion rate, a quantity that is read off redshifts. It also contradicts the human's own statement of theory 003, in which spacetime does expand.
+- 2026-12-07 (Claude): The first formula subtracts a "manifestation rate" from a "settlement rate" without defining either in units. The idea that light loses energy on the way instead of space stretching is an old one, usually called tired light, and is regarded as ruled out (from memory, unverified).

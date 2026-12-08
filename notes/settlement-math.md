@@ -73,3 +73,9 @@ As $\sigma(t)$ increases with time, the horizon $D_h$ shrinks, effectively "lock
 
 [[003-ontological-tension-settlement-model]]
 [[redshift-decay-model]]
+
+## Changes
+- 2026-12-07 (Claude): Written by gemma4:12b (2026-12-04 and earlier) and not checked by anyone. It does not follow `notes/README.md`. Read every statement as a `[guess]`. Nothing in it is derived: the growth law in section 2 is assumed, and the four curves in section 3 are a menu to fit with, not consequences of anything.
+- 2026-12-07 (Claude): Section 4 is wrong as written. A growth rate proportional to `t` means the size goes as `t^2`, which is accelerating, not "fails to produce acceleration". Any rising growth rate is acceleration; slowing needs a falling one.
+- 2026-12-07 (Claude): Section 6 does not hold together. "Settlement rate greater than c" makes the rate a speed, and then `c / sigma` is a bare number, not a distance.
+- 2026-12-07 (Claude): `H_obs = eta * alpha * t^delta` in section 1 rises with time. The measured expansion rate falls with time (`astropy.cosmology.Planck18`: 652 km/s/Mpc at age 1 Gyr, 67.7 today).
